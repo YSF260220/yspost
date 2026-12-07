@@ -374,7 +374,7 @@ function addGroup() {
   if (!canWrite()) return;
   const inp = textInput('', '예: 소통 방식 개선', 60);
   openSheet({
-    title: '새 그룹', sub: '공통·유사한 의견을 모을 상자입니다. 만든 뒤 포스트잇을 상자 안으로 끌어 넣으세요.', body: inp, okLabel: '만들기',
+    title: '새 그룹', sub: '공통·유사한 의견을 모을 상자입니다. 만든 뒤 메모를 상자 안으로 끌어 넣으세요.', body: inp, okLabel: '만들기',
     ok: async () => {
       const w = 440, h = 340, p = spawnPoint(w, h, true);
       const ok = await run(addDoc(collection(db, 'workshops', code, 'groups'), { title: inp.value.trim() || '새 그룹', author: uid, x: p.x, y: p.y, w, h, createdAt: Date.now() }));

@@ -1,4 +1,4 @@
-/* 보드 화면 — 잉크블루 벽 위의 흰 전지와 손글씨 포스트잇 */
+/* 보드 화면 — 잉크블루 벽 위의 흰 전지와 손글씨 메모 */
 html,body{height:100%}
 body{overflow:hidden;display:flex;flex-direction:column}
 .top{color:var(--on);padding:12px max(3vw,14px) 8px;display:flex;flex-wrap:wrap;align-items:flex-start;gap:6px 16px}
