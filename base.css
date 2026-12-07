@@ -1,0 +1,26 @@
+/* 공통 토큰과 기본 요소 */
+:root{color-scheme:light dark;--wall:light-dark(#22325c,#111827);--wall2:light-dark(#2c3f72,#1a2333);--paper:light-dark(#ffffff,#1e2532);--grid:light-dark(#e9edf5,#283041);--ink:light-dark(#141a26,#e9edf5);--soft:light-dark(#5b6476,#9aa4b6);--on:#f4f6fb;--acc:#ffd84d;--line:light-dark(#d6dbe6,#343d50);--field:light-dark(#f1f3f8,#2a3242);--danger:light-dark(#c62828,#ff8a80)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--wall);color:var(--ink);font:16px/1.5 "IBM Plex Sans KR",system-ui,sans-serif}
+button,.btn{font:inherit;cursor:pointer;border:0;border-radius:10px;min-height:44px;padding:0 14px;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,.btn:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+input,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:10px;padding:11px 12px;width:100%}
+.b1{background:var(--acc);color:#1b1b1b;font-weight:700}
+.b2{background:var(--wall2);color:var(--on)}
+.ghost{background:var(--field);color:var(--ink)}
+.del{background:transparent;color:var(--danger);border:1px solid currentColor}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#141a26;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:300;max-width:90vw}
+.toast.on{opacity:1}
+.veil{position:fixed;inset:0;background:rgba(10,14,24,.55);display:none;align-items:flex-end;justify-content:center;z-index:100}
+.veil.on{display:flex}
+.sheet{background:var(--paper);color:var(--ink);width:min(560px,100%);max-height:92dvh;overflow:auto;border-radius:18px 18px 0 0;padding:18px 18px max(18px,env(safe-area-inset-bottom));box-shadow:0 -10px 40px rgba(0,0,0,.3)}
+@media(min-width:700px){.veil{align-items:center}.sheet{border-radius:18px}}
+.sheet h2{margin:0 0 4px;font-size:19px}
+.sheet p.sub{margin:0 0 12px;color:var(--soft);font-size:14px}
+.row{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap;align-items:center}
+.row .sp{flex:1}
+label.f{display:block;font-size:14px;font-weight:600;margin:12px 0 6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
